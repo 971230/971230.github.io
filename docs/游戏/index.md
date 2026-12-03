@@ -16,6 +16,7 @@ hide:
     - [x] <a class="navigation" href="缺氧/存气相关/">存气相关</a>
     - [x] <a class="navigation" href="缺氧/火椒面包模块/">火椒面包</a>
     - [x] <a class="navigation" href="缺氧/水泉类开发/">水泉类开发</a>
+    - [x] <a class="navigation" href="缺氧/自建基地/">自建基地</a>
 - <a class="navigation" href="黑神话悟空/">二、黑神话悟空</a>
     - [x] <a class="navigation" href="黑神话悟空/全成就攻略/">全成就攻略</a>
 - <a class="navigation" href="空洞骑士/">三、空洞骑士</a>
