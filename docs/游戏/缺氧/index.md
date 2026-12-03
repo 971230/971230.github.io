@@ -11,7 +11,7 @@ icon: simple/oxygen
     在外太空岩深处，你手下的勤劳开拓者们需要熟练掌握科技，
     战胜新的陌生生命形式，以及利用难以置信的太空技术来生存。甚至，还有可能繁荣起来。
 
-    <img src="img/header_schinese.jpg">
+    <img src="img/header_schinese.webp">
 
     `殖民` `模拟` `基地建设` `生存` `资源管理` `建造` `2D`
 
