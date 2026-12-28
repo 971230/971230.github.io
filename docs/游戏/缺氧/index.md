@@ -15,7 +15,8 @@ icon: simple/oxygen
 
     `殖民` `模拟` `基地建设` `生存` `资源管理` `建造` `2D`
 
-- <a class="navigation" href="存气相关/">1️⃣ 存气相关</a>
-- <a class="navigation" href="火椒面包模块/">2️⃣ 火椒面包</a>
-- <a class="navigation" href="水泉类开发/">3️⃣ 水泉类开发</a>
-- <a class="navigation" href="自建基地/">4️⃣ 自建基地</a>
+- <a class="navigation" href="存气相关/">1. 存气相关</a>
+- <a class="navigation" href="火椒面包模块/">2. 火椒面包</a>
+- <a class="navigation" href="水泉类开发/">3. 水泉类开发</a>
+- <a class="navigation" href="自建基地/">4. 自建基地</a>
+- <a class="navigation" href="铌火山开发/">5. 铌火山开发</a>
